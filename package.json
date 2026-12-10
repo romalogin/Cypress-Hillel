@@ -1,0 +1,24 @@
+{
+  "name": "cypress",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/romalogin/Cypress-Hillel#readme",
+  "bugs": {
+    "url": "https://github.com/romalogin/Cypress-Hillel/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/romalogin/Cypress-Hillel.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cypress": "^16.5.1"
+  },
+  "devDependencies": {}
+}
